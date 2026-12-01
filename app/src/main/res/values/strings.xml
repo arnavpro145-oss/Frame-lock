@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">FrameLock</string>
+
+    <!-- Simple Yes/No Lens Setup -->
+    <string name="lens_setup_title">Does your phone have zoom lenses?</string>
+    <string name="lens_setup_subtitle">This helps FrameLock keep your photos sharp and avoid blurry digital zoom.</string>
+    <string name="lens_no_title">No, standard camera</string>
+    <string name="lens_no_desc">Keeps zoom at 1x for crisp detail and guides you to step closer instead.</string>
+    <string name="lens_yes_title">Yes, it has zoom lenses</string>
+    <string name="lens_yes_desc">Unlocks your phone\'s real zoom buttons and suggests when to zoom in or out.</string>
+    <string name="lens_setup_continue">Start Camera</string>
+    <string name="lens_sheet_title">Phone Camera Lenses</string>
+    <string name="lens_sheet_subtitle">Choose whether your phone has extra optical zoom cameras.</string>
+
+    <!-- Camera Permission Gate -->
+    <string name="permission_title">Ready to Take Great Photos</string>
+    <string name="permission_subtitle">FrameLock guides your framing and poses right on your phone—nothing is uploaded.</string>
+    <string name="permission_grant_button">Allow Camera</string>
+    <string name="permission_denied_hint">Camera access is turned off. Open Settings to turn on Camera access.</string>
+    <string name="permission_open_settings">Open Settings</string>
+
+    <!-- Pose Templates -->
+    <string name="pose_auto">Auto</string>
+    <string name="pose_stand">Stand</string>
+    <string name="pose_open">Open Arm</string>
+    <string name="pose_seated">Seated</string>
+    <string name="pose_portrait">Portrait</string>
+    <string name="pose_off">Off</string>
+
+    <!-- Pose Callouts -->
+    <string name="callout_stand_1">Relax shoulders</string>
+    <string name="callout_stand_2">Shift weight slightly</string>
+    <string name="callout_open_1">Raise one arm</string>
+    <string name="callout_open_2">Big natural smile</string>
+    <string name="callout_seated_1">Rest one arm</string>
+    <string name="callout_seated_2">Cross or angle legs</string>
+    <string name="callout_portrait_1">Angle chin slightly</string>
+    <string name="callout_portrait_2">Keep eyes relaxed</string>
+
+    <!-- Viewfinder Accessibility & Buttons -->
+    <string name="cd_toggle_flash">Toggle flash</string>
+    <string name="cd_pose_guide">Open pose guide</string>
+    <string name="cd_lens_settings">Change zoom lens setting</string>
+    <string name="cd_switch_camera">Switch camera</string>
+    <string name="cd_shutter_button">Take photo</string>
+    <string name="cd_last_photo_preview">View last photo</string>
+    <string name="cd_hero_optics">Smartphone camera lenses</string>
+    <string name="pose_button_label">Pose</string>
+
+    <!-- Friendly Coaching Tips -->
+    <string name="tip_align_dot">Move phone to match the dot to the circle</string>
+    <string name="tip_step_closer">Step a bit closer</string>
+    <string name="tip_step_back">Step back a little</string>
+    <string name="tip_raise_camera">Lift phone slightly</string>
+    <string name="tip_lower_camera">Aim slightly lower</string>
+    <string name="tip_move_left">Move slightly left</string>
+    <string name="tip_move_right">Move slightly right</string>
+    <string name="tip_level_phone">Hold phone level</string>
+    <string name="tip_locked">Looks great — tap to shoot!</string>
+    <string name="tip_tap_zoom_in">Tap for %sx closer</string>
+    <string name="tip_tap_zoom_out">Tap for %sx wider</string>
+
+    <!-- Quick Photo Preview Sheet -->
+    <string name="preview_sheet_title">Your Photo</string>
+    <string name="preview_locked_tag">Great Framing!</string>
+    <string name="preview_unlocked_tag">Saved</string>
+    <string name="preview_action_share">Share</string>
+    <string name="preview_action_gallery">All Photos</string>
+    <string name="preview_action_delete">Delete</string>
+    <string name="preview_close">Close</string>
+    <string name="capture_saved_cd">Saved photo</string>
+</resources>

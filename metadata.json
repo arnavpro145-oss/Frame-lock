@@ -1,0 +1,6 @@
+{
+  "name": "FrameLock",
+  "description": "Guided optical photography camera with real-time on-device computer vision for pose, portrait, and rule-of-thirds framing, hardware-tier zoom & focus optimization, haptic composition lock, and JPEG-only capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
